@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center the logo within the 108dp adaptive icon safe zone -->
+    <path
+        android:fillColor="#BB86FC"
+        android:pathData="M54,20L20,102.3L23.2,105.5L54,92L84.8,105.5L88,102.3L54,20Z" />
+</vector>
